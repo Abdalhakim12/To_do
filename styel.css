@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 60%;
+  margin: auto;
+  margin-top: 150px;
+}
+
+.inputs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: coral;
+  height: 100px;
+
+  & input {
+    width: 40%;
+    height: 40px;
+    padding-left: 10px;
+    font-size: 15px;
+    border: 1px solid transparent;
+    outline: none;
+
+    &:focus {
+      border: 1px solid gold;
+    }
+  }
+
+  & button {
+    width: 10%;
+    height: 40px;
+    font-size: 16px;
+    border: none;
+    background-color: gold;
+    font-weight: bold;
+    cursor: pointer;
+  }
+}
+
+.outputs {
+  color: white;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+#button_update {
+  display: none;
+}
+
+#notify {
+  position: absolute;
+  background-color: red;
+  padding: 15px 20px 15px 20px;
+  right: 1%;
+  top: 2%;
+  border-radius: 10px;
+  opacity: 0;
+  transition: 0.6s ease-in-out;
+
+  p {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 1px;
+  }
+}
+
+#add {
+  position: absolute;
+  background-color: green;
+  padding: 15px 20px 15px 20px;
+  right: 0;
+  top: 2%;
+  border-radius: 10px;
+  opacity: 0;
+  transition: 0.6s ease-in-out;
+
+  p {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 1px;
+  }
+}
+
+#update {
+  position: absolute;
+  background-color: yellow;
+  padding: 15px 20px 15px 20px;
+  right: 0;
+  top: 2%;
+  border-radius: 10px;
+  opacity: 0;
+  transition: 0.6s ease-in-out;
+
+  p {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 95%;
+    margin: auto;
+    margin-top: 10px;
+  }
+  .inputs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background-color: coral;
+    height: 100px;
+
+    & input {
+      width: 80%;
+      height: 40px;
+      padding-left: 10px;
+      font-size: 15px;
+      border: 1px solid transparent;
+      outline: none;
+
+      &:focus {
+        border: 1px solid gold;
+      }
+    }
+
+    & button {
+      width: 15%;
+      height: 40px;
+      font-size: 14px;
+      border: none;
+      background-color: gold;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  }
+
+  .fa-circle-xmark {
+    padding-left: 10px;
+  }
+
+  .fa-pen-to-square {
+    padding-right: 15px;
+  }
+}
